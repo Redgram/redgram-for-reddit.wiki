@@ -14,7 +14,7 @@ The purpose of this project is to provide the best open-source experience for An
 
 Please follow this structure of the pages:
 
-- [Installation](Redgram/redgram-for-reddit/wiki/Installation)
+- [Installation](/Installation)
 - File Structure
 - Design
 - Code Structure
