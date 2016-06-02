@@ -14,7 +14,7 @@ The purpose of this project is to provide the best open-source experience for An
 
 Please follow this structure of the pages:
 
-- [Installation](/Installation)
+- [Installation](./wiki/Installation)
 - File Structure
 - Design
 - Code Structure
