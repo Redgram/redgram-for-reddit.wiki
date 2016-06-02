@@ -12,7 +12,7 @@ The purpose of this project is to provide the best open-source experience for An
 
 ## Table of Contents
 
-Please follow this structure of the pages:
+Follow this structure of the pages:
 
 - [Installation](./Installation)
 - [File Structure](./File-Structure)
