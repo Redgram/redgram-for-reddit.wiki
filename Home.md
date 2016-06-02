@@ -15,12 +15,12 @@ The purpose of this project is to provide the best open-source experience for An
 Please follow this structure of the pages:
 
 - [Installation](./Installation)
-- File Structure
-- Design
-- Code Structure
-- Code Style
-- Build Architecture
-- Supported Features
-- Release Notes
-- Contribution
-- Libraries
+- [File Structure](./File-Structure)
+- [Design](./Design)
+- [Code Structure](./Code-Structure)
+- [Code Style](./Code-Style)
+- [Build Architecture](./Build-Architecture)
+- [Supported Features](./Supported-Features)
+- [Release Notes](./Release-Notes)
+- [Contribution](./Contribution)
+- [Libraries](./Libraries)
