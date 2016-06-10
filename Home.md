@@ -19,7 +19,7 @@ Follow this structure of the pages:
 - [Design](./Design)
 - [Code Structure](./Code-Structure)
 - [Code Style](./Code-Style)
-- [Build Architecture](./Build-Architecture)
+- [Branch Model](./Branch-Model)
 - [Supported Features](./Supported-Features)
 - [Release Notes](./Release-Notes)
 - [Contribution](./Contribution)
