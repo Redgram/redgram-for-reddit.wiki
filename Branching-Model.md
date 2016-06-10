@@ -1,1 +1,1 @@
-Build Architecture
+![](https://github.com/Redgram/redgram-for-reddit/blob/master/images/branching_model_trans.png)
