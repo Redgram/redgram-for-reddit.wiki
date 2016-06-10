@@ -21,6 +21,6 @@ Follow this structure of the pages:
 - [Code Style](./Code-Style)
 - [Supported Features](./Supported-Features)
 - [Release Notes](./Release-Notes)
-- [Branch Model](./Branch-Model)
+- [Branching Model](./Branching-Model)
 - [Contribution](./Contribution)
 - [Libraries](./Libraries)
