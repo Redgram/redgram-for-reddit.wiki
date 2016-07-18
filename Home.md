@@ -14,6 +14,7 @@ The purpose of this project is to provide the best open-source experience for An
 
 Follow this structure of the pages:
 
+- [Home](./Home)
 - [Installation](./Installation)
 - [File Structure](./File-Structure)
 - [Design](./Design)
