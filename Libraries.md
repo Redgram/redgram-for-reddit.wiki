@@ -1,1 +1,17 @@
-Libraries
+The project requires decent knowledge of the best utility libraries out there. These include HTTP, dependency injection and custom views libraries. Here is the list:
+
+- [Dagger 2](http://google.github.io/dagger/)
+- [RxJava](https://github.com/ReactiveX/RxJava)
+- [RxAndroid](https://github.com/ReactiveX/RxAndroid)
+- [RxLifeCycle](https://github.com/trello/RxLifecycle)
+- [Retrofit 2](https://github.com/square/retrofit)
+- [OkHttp](https://github.com/square/okhttp)
+- [Gson](https://github.com/google/gson)
+- [Joda Time](http://www.joda.org/joda-time/)
+- [ButterKnife](http://jakewharton.github.io/butterknife/)
+- [Fresco](https://github.com/facebook/fresco)
+- [Realm Database](https://realm.io/news/realm-for-android/)
+- [Ice Pick](https://github.com/frankiesardo/icepick)
+- [SlidingUpPanel](https://github.com/umano/AndroidSlidingUpPanel)
+- [SlidableActivity](https://github.com/r0adkll/Slidr)
+- [Material-Dialogs](https://github.com/afollestad/material-dialogs)
